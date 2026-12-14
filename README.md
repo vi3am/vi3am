@@ -133,7 +133,7 @@ object Developer {
 <p align="left">
 
 - 🌐 Portfolio: Coming Soon
-- 📧 Email: reounkeovisal@gmail.com
+- 📧 Email: keovisal.main@gmail.com
 - 💼 LinkedIn: Coming Soon
 
 </p>
